@@ -1,0 +1,1 @@
+Welcome to the TRIWAV wiki! This is where we, as a team, can document exactly what we want this game to be. It is a place to store quotes, descriptions, and images that come up in the dev chatrooms, so that we don't have to dig through chat logs all the time to figure out exactly what we are looking for.
